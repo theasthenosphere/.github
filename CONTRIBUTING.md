@@ -18,6 +18,6 @@ Contributions are evaluated on demonstrated behavior, clarity, reproducibility, 
 - Do not remove checks, weaken fail-closed behavior, or replace unsupported functionality with an opaque workaround merely to make a test pass. Explain any necessary change to a trust or verification boundary.
 - Never include credentials, private data, private model weights, unreleased source, or private research links in public contributions.
 
-AI-assisted contributions are welcome where the project's access and contribution rules allow them. Disclose material AI assistance in the PR, identify the parts you validated, and take responsibility for the submitted changes. Review generated code, tests, and claims rather than treating tool output as proof.
+AI-assisted contributions are welcome and encouraged where the project's access and contribution rules allow them. No disclosure of AI use is required. Contributors are responsible for the submitted changes and for validating code, tests, and claims regardless of how the material was produced.
 
 Maintainers decide whether and when to merge a contribution. Passing CI is helpful evidence, not automatic acceptance. Use the pull request template and respond constructively to review.

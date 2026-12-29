@@ -25,6 +25,3 @@ What changed, and why?
 - [ ] External sources and dependencies are attributed; license notices are retained.
 - [ ] No secrets, private data, or unreleased assets are included.
 
-## AI assistance
-
-Describe material AI assistance, if any, and what you independently reviewed or verified.
